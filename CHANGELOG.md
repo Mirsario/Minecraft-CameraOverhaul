@@ -25,6 +25,10 @@
 | [1.0.1](#101)                         | `2020-12-06` |
 | [1.0.0](#100)                         | `2020-11-30` |
 
+# Work in Progress
+- Fixed issue [#123](<https://github.com/Mirsario/Minecraft-CameraOverhaul/issues/123>) (Camera sometimes jolts when flying, or when toggling Leawind's Third Person)
+  (Thanks, `@EyKettle`!) ([PR #124](<https://github.com/Mirsario/Minecraft-CameraOverhaul/pull/124>))
+
 # 2.1.2
 - Minecraft 26.2 and 26.3+ support.
 - Fixed issue [#121](<https://github.com/Mirsario/Minecraft-CameraOverhaul/issues/121>) (Configuration screen broken in 26.2 under Fabric)
