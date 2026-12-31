@@ -51,6 +51,9 @@ public final class ScreenShakes {
 	public static void modifyCameraTransform(Transform transform) {
 		transform.eulerRot.add(calculatedOffset);
 	}
+	public static void resetOffset() {
+		calculatedOffset.set(0.0);
+	}
 
 	private static int extractIndex(long handle) { return (int)handle; }
 	private static int extractVersion(long handle) { return (int)(handle >> 32); }
