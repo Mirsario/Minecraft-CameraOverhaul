@@ -35,6 +35,12 @@ public final class CameraSystem {
 
 		if (!cfg.general.enabled
 		|| (!cfg.general.enableInThirdPerson && context.perspective != CameraContext.Perspective.FIRST_PERSON)) {
+			ScreenShakes.resetOffset();
+			prevVerticalVelocityPitchOffset = 0;
+			prevForwardVelocityPitchOffset = 0;
+			turningRollTargetOffset = 0;
+			prevStrafingRollOffset = 0;
+			prevCameraPerspective = cfg.general.enabled ? context.perspective : null;
 			return;
 		}
 
